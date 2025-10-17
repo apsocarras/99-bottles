@@ -50,8 +50,8 @@ def main():
     n: NumBottles = NumBottles()
     while n > 0:
         print(on_the_wall(n))
-        print(take_one_down(n - 1))
-        n -= 1
+        print(take_one_down((n := n - 1)))
+        # ^^ `:=` to make self-modification explicit
     print(on_the_wall(n))
     print(go_to_the_store())
 
