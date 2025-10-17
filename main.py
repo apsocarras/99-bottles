@@ -34,7 +34,7 @@ class NumBottles:
         return self._num_bottles > int(other)
 
 
-def on_the_wall(n: NumBottles):
+def on_the_wall(n: NumBottles) -> str:
     return f"{str(n)} of beer on the wall, {str(n).lower()} of beer."
 
 
@@ -46,7 +46,7 @@ def go_to_the_store() -> LiteralString:
     return "Go to the store and buy some more, 99 bottles of beer on the wall."
 
 
-def main():
+def main() -> None:
     n: NumBottles = NumBottles()
     while n > 0:
         print(on_the_wall(n))
