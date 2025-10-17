@@ -30,10 +30,8 @@ class NumBottles:
     def __int__(self) -> int:
         return self._num_bottles
 
-    def __gt__(self, other: object) -> bool:
-        if isinstance(other, SupportsInt):
-            return self._num_bottles > int(other)
-        raise TypeError(type(other))
+    def __gt__(self, other: SupportsInt) -> bool:
+        return self._num_bottles > int(other)
 
 
 def on_the_wall(n: NumBottles):
